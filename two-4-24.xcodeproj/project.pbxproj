@@ -1,0 +1,703 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		797F9FE02F71D2C20044675E /* two-4-24 Watch Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 797F9FD62F71D2C00044675E /* two-4-24 Watch Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		797F9FEC2F71D3580044675E /* Messages.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 797F9FEB2F71D3580044675E /* Messages.framework */; };
+		797F9FF82F71D35A0044675E /* two-4-24 Watch.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 797F9FE92F71D3580044675E /* two-4-24 Watch.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		797FA02A2F71D77F0044675E /* TwoFourTwentyFour in Frameworks */ = {isa = PBXBuildFile; productRef = 797FA0292F71D77F0044675E /* TwoFourTwentyFour */; };
+		797FA02C2F71D7CC0044675E /* TwoFourTwentyFour in Frameworks */ = {isa = PBXBuildFile; productRef = 797FA02B2F71D7CC0044675E /* TwoFourTwentyFour */; };
+		797FA02E2F71D7D60044675E /* TwoFourTwentyFour in Frameworks */ = {isa = PBXBuildFile; productRef = 797FA02D2F71D7D60044675E /* TwoFourTwentyFour */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		797F9FDE2F71D2C20044675E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 797F9FBC2F71D14A0044675E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 797F9FD52F71D2C00044675E;
+			remoteInfo = "2-4-24 Watch Watch App";
+		};
+		797F9FF62F71D35A0044675E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 797F9FBC2F71D14A0044675E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 797F9FE82F71D3580044675E;
+			remoteInfo = "two-4-24 Watch";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		797F9FE42F71D2C20044675E /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				797F9FE02F71D2C20044675E /* two-4-24 Watch Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		797F9FFD2F71D35A0044675E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				797F9FF82F71D35A0044675E /* two-4-24 Watch.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		797F9FC42F71D14A0044675E /* two-4-24.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "two-4-24.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		797F9FD62F71D2C00044675E /* two-4-24 Watch Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "two-4-24 Watch Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		797F9FE92F71D3580044675E /* two-4-24 Watch.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "two-4-24 Watch.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		797F9FEB2F71D3580044675E /* Messages.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Messages.framework; path = System/Library/Frameworks/Messages.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		797F9FC62F71D14A0044675E /* 2-4-24 iOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "2-4-24 iOS";
+			sourceTree = "<group>";
+		};
+		797F9FD72F71D2C00044675E /* 2-4-24 Watch */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "2-4-24 Watch";
+			sourceTree = "<group>";
+		};
+		797F9FED2F71D3580044675E /* 2-4-24 iMessage */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "2-4-24 iMessage";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		797F9FC12F71D14A0044675E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				797FA02A2F71D77F0044675E /* TwoFourTwentyFour in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		797F9FD32F71D2C00044675E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				797FA02C2F71D7CC0044675E /* TwoFourTwentyFour in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		797F9FE62F71D3580044675E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				797FA02E2F71D7D60044675E /* TwoFourTwentyFour in Frameworks */,
+				797F9FEC2F71D3580044675E /* Messages.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		797F9FBB2F71D14A0044675E = {
+			isa = PBXGroup;
+			children = (
+				797F9FC62F71D14A0044675E /* 2-4-24 iOS */,
+				797F9FD72F71D2C00044675E /* 2-4-24 Watch */,
+				797F9FED2F71D3580044675E /* 2-4-24 iMessage */,
+				797F9FEA2F71D3580044675E /* Frameworks */,
+				797F9FC52F71D14A0044675E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		797F9FC52F71D14A0044675E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				797F9FC42F71D14A0044675E /* two-4-24.app */,
+				797F9FD62F71D2C00044675E /* two-4-24 Watch Watch App.app */,
+				797F9FE92F71D3580044675E /* two-4-24 Watch.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		797F9FEA2F71D3580044675E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				797F9FEB2F71D3580044675E /* Messages.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		797F9FC32F71D14A0044675E /* two-4-24 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 797F9FCF2F71D14B0044675E /* Build configuration list for PBXNativeTarget "two-4-24" */;
+			buildPhases = (
+				797F9FC02F71D14A0044675E /* Sources */,
+				797F9FC12F71D14A0044675E /* Frameworks */,
+				797F9FC22F71D14A0044675E /* Resources */,
+				797F9FE42F71D2C20044675E /* Embed Watch Content */,
+				797F9FFD2F71D35A0044675E /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				797F9FDF2F71D2C20044675E /* PBXTargetDependency */,
+				797F9FF72F71D35A0044675E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				797F9FC62F71D14A0044675E /* 2-4-24 iOS */,
+			);
+			name = "two-4-24";
+			packageProductDependencies = (
+				797FA0292F71D77F0044675E /* TwoFourTwentyFour */,
+			);
+			productName = "two-4-24";
+			productReference = 797F9FC42F71D14A0044675E /* two-4-24.app */;
+			productType = "com.apple.product-type.application";
+		};
+		797F9FD52F71D2C00044675E /* two-4-24 Watch Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 797F9FE12F71D2C20044675E /* Build configuration list for PBXNativeTarget "two-4-24 Watch Watch App" */;
+			buildPhases = (
+				797F9FD22F71D2C00044675E /* Sources */,
+				797F9FD32F71D2C00044675E /* Frameworks */,
+				797F9FD42F71D2C00044675E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				797F9FD72F71D2C00044675E /* 2-4-24 Watch */,
+			);
+			name = "two-4-24 Watch Watch App";
+			packageProductDependencies = (
+				797FA02B2F71D7CC0044675E /* TwoFourTwentyFour */,
+			);
+			productName = "2-4-24 Watch Watch App";
+			productReference = 797F9FD62F71D2C00044675E /* two-4-24 Watch Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		797F9FE82F71D3580044675E /* two-4-24 Watch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 797F9FFA2F71D35A0044675E /* Build configuration list for PBXNativeTarget "two-4-24 Watch" */;
+			buildPhases = (
+				797F9FE52F71D3580044675E /* Sources */,
+				797F9FE62F71D3580044675E /* Frameworks */,
+				797F9FE72F71D3580044675E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				797F9FED2F71D3580044675E /* 2-4-24 iMessage */,
+			);
+			name = "two-4-24 Watch";
+			packageProductDependencies = (
+				797FA02D2F71D7D60044675E /* TwoFourTwentyFour */,
+			);
+			productName = "two-4-24 Watch";
+			productReference = 797F9FE92F71D3580044675E /* two-4-24 Watch.appex */;
+			productType = "com.apple.product-type.app-extension.messages";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		797F9FBC2F71D14A0044675E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					797F9FC32F71D14A0044675E = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					797F9FD52F71D2C00044675E = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					797F9FE82F71D3580044675E = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+				};
+			};
+			buildConfigurationList = 797F9FBF2F71D14A0044675E /* Build configuration list for PBXProject "two-4-24" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 797F9FBB2F71D14A0044675E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				797FA0282F71D77F0044675E /* XCLocalSwiftPackageReference "../2-4-24" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 797F9FC52F71D14A0044675E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				797F9FC32F71D14A0044675E /* two-4-24 */,
+				797F9FD52F71D2C00044675E /* two-4-24 Watch Watch App */,
+				797F9FE82F71D3580044675E /* two-4-24 Watch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		797F9FC22F71D14A0044675E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		797F9FD42F71D2C00044675E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		797F9FE72F71D3580044675E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		797F9FC02F71D14A0044675E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		797F9FD22F71D2C00044675E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		797F9FE52F71D3580044675E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		797F9FDF2F71D2C20044675E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 797F9FD52F71D2C00044675E /* two-4-24 Watch Watch App */;
+			targetProxy = 797F9FDE2F71D2C20044675E /* PBXContainerItemProxy */;
+		};
+		797F9FF72F71D35A0044675E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 797F9FE82F71D3580044675E /* two-4-24 Watch */;
+			targetProxy = 797F9FF62F71D35A0044675E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		797F9FCD2F71D14B0044675E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = CQ5NNXL8XR;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		797F9FCE2F71D14B0044675E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = CQ5NNXL8XR;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		797F9FD02F71D14B0044675E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CQ5NNXL8XR;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "2-4-24";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.bicoastalai.two-4-24";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		797F9FD12F71D14B0044675E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CQ5NNXL8XR;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "2-4-24";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.bicoastalai.two-4-24";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		797F9FE22F71D2C20044675E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CQ5NNXL8XR;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "2-4-24 Watch";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "com.bicoastalai.two-4-24";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.bicoastalai.two-4-24.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.6;
+			};
+			name = Debug;
+		};
+		797F9FE32F71D2C20044675E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CQ5NNXL8XR;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "2-4-24 Watch";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "com.bicoastalai.two-4-24";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.bicoastalai.two-4-24.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.6;
+			};
+			name = Release;
+		};
+		797F9FFB2F71D35A0044675E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CQ5NNXL8XR;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "2-4-24 iMessage-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.bicoastalai.two-4-24.two-4-24-Watch";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		797F9FFC2F71D35A0044675E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CQ5NNXL8XR;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "2-4-24 iMessage-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.bicoastalai.two-4-24.watch";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		797F9FBF2F71D14A0044675E /* Build configuration list for PBXProject "two-4-24" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				797F9FCD2F71D14B0044675E /* Debug */,
+				797F9FCE2F71D14B0044675E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		797F9FCF2F71D14B0044675E /* Build configuration list for PBXNativeTarget "two-4-24" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				797F9FD02F71D14B0044675E /* Debug */,
+				797F9FD12F71D14B0044675E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		797F9FE12F71D2C20044675E /* Build configuration list for PBXNativeTarget "two-4-24 Watch Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				797F9FE22F71D2C20044675E /* Debug */,
+				797F9FE32F71D2C20044675E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		797F9FFA2F71D35A0044675E /* Build configuration list for PBXNativeTarget "two-4-24 Watch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				797F9FFB2F71D35A0044675E /* Debug */,
+				797F9FFC2F71D35A0044675E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		797FA0282F71D77F0044675E /* XCLocalSwiftPackageReference "../2-4-24" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../2-4-24";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		797FA0292F71D77F0044675E /* TwoFourTwentyFour */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TwoFourTwentyFour;
+		};
+		797FA02B2F71D7CC0044675E /* TwoFourTwentyFour */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 797FA0282F71D77F0044675E /* XCLocalSwiftPackageReference "../2-4-24" */;
+			productName = TwoFourTwentyFour;
+		};
+		797FA02D2F71D7D60044675E /* TwoFourTwentyFour */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 797FA0282F71D77F0044675E /* XCLocalSwiftPackageReference "../2-4-24" */;
+			productName = TwoFourTwentyFour;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 797F9FBC2F71D14A0044675E /* Project object */;
+}
